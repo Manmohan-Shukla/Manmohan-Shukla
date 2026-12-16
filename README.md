@@ -1,69 +1,124 @@
-<h2 align="left">Hi 👋! My name is  Manmohan Shukla I'm a Passionate Full-Stack developer from India</h2>
+<div align="center">
 
-###
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=manmohan-shukla&label=Profile%20views&color=0e75b6&style=flat" alt="manmohan-shukla" /> </p>
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:00BFFF&height=220&section=header&text=Manmohan%20Shukla&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18)
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=manmohan-shukla&theme=radical" alt="manmohan-shukla" /></a> </p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Backend+%26+Real-Time+Systems;AI-Powered+Applications;Competitive+Programmer;Always+Learning%2C+Always+Building)](https://git.io/typing-svg)
 
-<br clear="both">
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manmohan-Shukla)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
+
+![Profile views](https://komarev.com/ghpvc/?username=Manmohan-Shukla&label=PROFILE+VIEWS&color=4338ca&style=for-the-badge)
+
+</div>
+
+## 👨‍💻 About Me
+
+```typescript
+const manmohan = {
+  education: "B.Tech, MMMUT Gorakhpur | 2023–2027",
+  experience: "1 year of full-stack development internship",
+  interests: ["Backend Engineering", "Distributed Systems", "AI", "Real-Time Apps"],
+  languages: ["C++", "TypeScript", "JavaScript", "Python"],
+  currentlyBuilding: "Reliable, scalable, AI-powered applications",
+  philosophy: "Learn deeply. Build consistently. Improve continuously."
+};
+```
+
+## 🏆 Competitive Programming
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Manmohan-Shukla&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-<!--   <img src="https://streak-stats.demolab.com?user=Manmohan-Shukla&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  /> -->
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Manmohan-Shukla&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+![LeetCode](https://img.shields.io/badge/LeetCode-550%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+![CodeChef](https://img.shields.io/badge/CodeChef-4%20Star%20%7C%201826-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
+![Codeforces](https://img.shields.io/badge/Codeforces-Pupil-008000?style=for-the-badge&logo=codeforces&logoColor=white)
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Manmohan_Shukla?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Manmohan_Shukla/)
+
 </div>
 
-###
+- Global rank **111** in CodeChef Starters 221 (Division 2).
+- Solved **550+ LeetCode problems**.
+- Ranked **33/120** in the internal Smart India Hackathon 2025.
 
-<div align="center" style:" gap: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sdl/sdl-original.svg" height="30" alt="sdl logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-</div>
-
-<br/> 
- 
-<div align="center" style:" gap: 10px;">
-  <a href="https://manmohanshukla815@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/manmohan-shukla-291a5727b/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://stackoverflow.com/users/24529281/manmohan-shukla" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Stackoverflow&logo=stackoverflow&label=&color=FE7A16&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="stackoverflow logo"  />
-  </a>
-</div>
-
-###
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/Manmohan_Shukla?ext=heatmap" alt="LeetCode Stats" />
-</div>
-
+## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Manmohan-Shukla/Manmohan-Shukla/output/snake.svg" alt="Snake animation" />
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=cpp,py,js,ts,java&theme=dark)
+
+**Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark)
+
+**Backend & Databases**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,prisma&theme=dark)
+
+**Cloud, DevOps & Tools**
+
+![Tools](https://skillicons.dev/icons?i=aws,docker,jenkins,nginx,linux,git,github,githubactions,postman,vercel&perline=5&theme=dark)
+
+**Data & AI**
+
+![Python tools](https://skillicons.dev/icons?i=py,sklearn&theme=dark)
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy) ![LLM APIs](https://img.shields.io/badge/LLM_APIs-4338CA?style=flat-square)
+
 </div>
 
-###
+## 🚀 Featured Projects
 
+| Project | Description | Links |
+| --- | --- | --- |
+| **CanvasDraw** | Real-time collaborative whiteboard with WebSockets, AI diagram analysis, PostgreSQL and AWS deployment. | [Source](https://github.com/Manmohan-Shukla/CanvasDraw) · [Demo](https://canvas-draw-my-app.vercel.app/) |
+| **Code Deterministic AI** | Hybrid code analysis platform with LLM integration, static analysis, content-hash caching and authentication. | [Source](https://github.com/Manmohan-Shukla/v0-code-deterministic-ai) · [Demo](https://v0-code-deterministic-ai.vercel.app/login) |
+| **DFA Simulator** | Automata simulation and Hopcroft minimization with interactive state tracing and 200+ tests. | |
+| **Customer Churn Prediction** | Machine learning pipeline for customer churn classification and retention analysis. | |
 
+## 💼 Experience
 
-###
+**Full Stack Developer Intern — Multiqo Concept Pvt. Ltd.**  
+April 2025 – April 2026
+
+- Developed internal MERN applications with JWT authentication and role-based access control.
+- Integrated 15+ REST APIs and contributed to a 30% latency reduction.
+- Worked with Docker and Jenkins CI/CD pipelines.
+- Improved Lighthouse performance score from 62 to 89.
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Manmohan-Shukla&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manmohan-Shukla&layout=compact&theme=tokyonight&hide_border=true" />
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Manmohan-Shukla&theme=tokyonight&hide_border=true)](https://github.com/Manmohan-Shukla)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Manmohan-Shukla&theme=tokyo-night&hide_border=true&area=true)
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manmohan-Shukla/Manmohan-Shukla/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Manmohan-Shukla/Manmohan-Shukla/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/Manmohan-Shukla/Manmohan-Shukla/output/github-contribution-grid-snake.svg" />
+</picture>
+</div>
+
+## 🤝 Let's Connect
+
+I'm interested in software engineering, backend development, AI-powered products and challenging engineering problems. Open to internships, full-time opportunities and meaningful collaborations.
+
+<div align="center">
+
+**Build. Break. Learn. Repeat.**
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:00BFFF&height=120&section=footer)
+
+</div>
